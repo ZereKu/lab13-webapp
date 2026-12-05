@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР 13 — Облачное веб-приложение</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="tag">ОБЛАЧНЫЕ ИНФОРМАЦИОННЫЕ СИСТЕМЫ</div>
+      <h1>Привет из веб-приложения!</h1>
+      <p class="lead">Лабораторная работа № 13 — развёртывание веб-приложения</p>
+      <div class="info">
+        <p><span>Платформа</span> Docker + Nginx (локальная демонстрация)</p>
+        <p><span>Тип приложения</span> Статический сайт HTML/CSS</p>
+        <p><span>Студент</span> [ФИО]</p>
+        <p><span>Группа</span> [номер группы]</p>
+      </div>
+      <button id="checkButton">Проверить работу сайта</button>
+      <p id="status" class="status" aria-live="polite">Ожидание проверки…</p>
+    </section>
+    <footer>Сайт обслуживается веб-сервером Nginx в Docker-контейнере.</footer>
+  </main>
+  <script>
+    document.getElementById("checkButton").addEventListener("click", () => {
+      document.getElementById("status").textContent =
+        "Сайт работает: HTML, CSS и JavaScript загружены успешно.";
+    });
+  </script>
+</body>
+</html>
